@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biteck De Bong Ethan Cade - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BITECK <span>ETHAN</span></div>
+            
+            <button class="menu-toggle" id="mobile-menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-btn" title="Changer le thème">
+                        <span class="material-symbols-outlined" id="theme-icon">light_mode</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-text">
+            <h1>Je suis Ethan Cade, <br>Développeur en devenir passionné par le web et le design !</h1>
+            <a href="#projects" class="btn">Voir mes projets</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://res.cloudinary.com/dqywhkfgu/image/upload/v1774354180/WA_1774354049714_owwyd3.jpg" alt="Portrait de Ethan Cade" class="circle-img">
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>À propos</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Je m'appelle Ethan Cade, passionné par la création de sites web modernes et interactifs. Je suis actuellement étudiant à l'IUT de Douala en développement web, et je cherche à perfectionner mes compétences en JavaScript, HTML, CSS, ainsi que sur des stacks avancées comme Next.js et Supabase.</p>
+                <p>J'adore transformer mes idées en projets concrets, automatiser des processus et expérimenter avec les nouvelles technologies pour concevoir des interfaces haut de gamme.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://res.cloudinary.com/droxtvmsy/image/upload/v1780243882/WhatsApp_Image_2026-05-31_at_18.09.53_hznvv3.jpg" alt="Ethan en plein travail" class="rounded-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2>Mes Projets</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="https://res.cloudinary.com/droxtvmsy/image/upload/v1780382870/Capture_amzdun.jpg" alt="Projet Sentinelle" class="project-img">
+                <div class="project-info">
+                    <h3>JS Tuto</h3>
+                    <p>Page web d'apprentissage de JavaScript</p>
+                    <div class="tags">
+                        <span>#HTML</span> <span>#CSS</span> <span>#JavaScript</span>
+                    </div>
+                    <a href="https://js-tuto.netlify.app/" class="btn-small">Voir</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://res.cloudinary.com/droxtvmsy/image/upload/v1780236571/folio_fevppv.jpg" alt="Projet Vendrix" class="project-img">
+                <div class="project-info">
+                    <h3>Portfolio</h3>
+                    <p>Mon portfolio personnel pour présenter mes services et projets</p>
+                    <div class="tags">
+                        <span>#React</span> <span>#TailwindCss</span> <span>#Typescript</span>
+                    </div>
+                    <a href="https://biteckethan.com/" class="btn-small">Voir</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://res.cloudinary.com/droxtvmsy/image/upload/v1780382869/Capture1_mf5t4y.jpg" alt="Mini-jeu interactif" class="project-img">
+                <div class="project-info">
+                    <h3>Calculatrice</h3>
+                    <p>Une simple calculatrice web construite en HTML, CSS et JavaScript</p>
+                    <div class="tags">
+                        <span>#HTML</span> <span>#CSS</span> <span>#JavaScript</span>
+                    </div>
+                    <a href="https://devoir-calculatrice.netlify.app/" class="btn-small">Voir</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Mes Compétences</h2>
+        <div class="skills-container">
+            <div class="skills-box">
+                <h3>Hard Skills</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>HTML / CSS</span> <span>95%</span></div>
+                    <div class="progress-bar"><div class="progress cyan-bar" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>JavaScript / React</span> <span>85%</span></div>
+                    <div class="progress-bar"><div class="progress cyan-bar" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>UI/UX Design (Figma)</span> <span>90%</span></div>
+                    <div class="progress-bar"><div class="progress cyan-bar" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Bases de données (Supabase)</span> <span>80%</span></div>
+                    <div class="progress-bar"><div class="progress cyan-bar" style="width: 80%;"></div></div>
+                </div>
+            </div>
+            
+            <div class="skills-box">
+                <h3>Soft Skills</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Gestion de projet</span> <span>85%</span></div>
+                    <div class="progress-bar"><div class="progress green-bar" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Résolution de problèmes</span> <span>95%</span></div>
+                    <div class="progress-bar"><div class="progress green-bar" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Adaptabilité</span> <span>90%</span></div>
+                    <div class="progress-bar"><div class="progress green-bar" style="width: 90%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Vous avez un projet en tête ? <br>N'hésitez pas à me contacter</h2>
+        
+        <form id="contact-form" action="https://formsubmit.co/biteckdebongethancade@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Nouveau message du Portfolio !">
+            
+            <div class="form-group row">
+                <input type="text" name="prenom" placeholder="Votre prénom" required>
+                <input type="text" name="nom" placeholder="Votre nom" required>
+            </div>
+            <div class="form-group">
+                <input type="text" name="sujet" placeholder="Votre sujet" required>
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="6" placeholder="Votre message..." required></textarea>
+            </div>
+            <button type="submit" class="btn">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Designed by Ethan Cade with HTML CSS JS</p>
+        <p>Tous droits réservés - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
