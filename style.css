@@ -11,14 +11,14 @@
     --green-accent: #2ecc71;
 }
 
-/* Thème Sombre Premium (Par défaut dans le HTML) */
+
 [data-theme="dark"] {
     --bg-color: #121212;
     --text-color: #f5f5f5;
     --primary-color: #00d2b5;
     --secondary-color: #1e1e1e;
     --card-bg: #1e1e1e;
-    --input-bg: #1a1a1a; /* Fond très sombre pour les inputs comme sur la maquette */
+    --input-bg: #1a1a1a;
     --input-border: #333333;
     --bar-bg: #333333;
 }
@@ -54,7 +54,7 @@ h2 {
 .btn {
     display: inline-block;
     background-color: var(--primary-color);
-    color: #121212; /* Texte foncé sur bouton cyan pour le contraste */
+    color: #121212;
     padding: 12px 30px;
     text-decoration: none;
     border-radius: 8px;
@@ -83,7 +83,7 @@ h2 {
     text-decoration: underline;
 }
 
-/* --- Navigation (Fixe en haut) --- */
+
 header {
     position: sticky;
     top: 0;
@@ -343,7 +343,7 @@ header {
     background-color: var(--green-accent);
 }
 
-/* --- Contact Form (Style Maquette Sombre) --- */
+/* --- Contact Form --- */
 .contact-section form {
     max-width: 650px;
     margin: 0 auto;
@@ -387,9 +387,7 @@ footer {
     font-weight: 500;
 }
 
-/* =========================================
-   RESPONSIVE DESIGN (Tablettes & Mobiles)
-   ========================================= */
+
 @media screen and (max-width: 900px) {
     .hero-section, .about-container, .skills-container {
         flex-direction: column;
